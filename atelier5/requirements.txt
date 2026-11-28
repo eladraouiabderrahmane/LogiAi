@@ -1,0 +1,9 @@
+# Dépendances d'exécution (celles qui vont dans l'image Docker)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+scikit-learn==1.8.0   # figée : model.joblib doit être relu avec la version qui l'a produit
+pandas>=2.0
+numpy>=1.26
+joblib>=1.3
+python-dotenv>=1.0
