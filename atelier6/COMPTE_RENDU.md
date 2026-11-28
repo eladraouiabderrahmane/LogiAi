@@ -189,4 +189,4 @@ requirements.txt
 - Étude de conception (section architecture) : `docs/etude-de-conception.md`
 - `.gitignore` : j'ai ajouté `dist/`, `build/` et `*.egg-info/`, pour que `git status` ne les montre pas.
 
-Lien de la pull request : _à compléter_
+Lien de la pull request : https://github.com/eladraouiabderrahmane/LogiAi/pull/3
