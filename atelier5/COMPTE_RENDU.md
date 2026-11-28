@@ -257,4 +257,4 @@ L'API (Python, scikit-learn, pandas, modèle chargé) pèse environ 9 fois plus 
 - **Ce qui resterait insuffisant en production :** pas de HTTPS, donc la clé circule en clair. Le port 8001 est publié, ce qui permet de contourner Nginx. Une seule clé est partagée par tous les utilisateurs, sans expiration, et elle est saisie dans une page web. Il n'y a ni limitation de débit ni journalisation centralisée, et l'image de base `nginx:alpine` n'est pas figée à une version précise.
 
 ## 7. Pull request
-Lien : _à compléter après le push_
+Lien : https://github.com/eladraouiabderrahmane/LogiAi/pull/2
